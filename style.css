@@ -1,0 +1,50 @@
+
+#clock {
+  width: 50%;
+  height: 50%;
+  margin: 10% auto;
+  padding: 40px;
+  text-align: center;
+  font-size: 60px;
+  color: #e6f1ff;
+  background: rgba(25, 25, 40, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4),
+              inset 0 0 20px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  letter-spacing: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+#clock:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.4);
+}
+
+
+.btn {
+  width: 120px;
+  height: 45px;
+  margin: 30px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(145deg, #00bcd4, #006064);
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.3);
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 188, 212, 0.6);
+  background: linear-gradient(145deg, #00e5ff, #0097a7);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 8px rgba(0, 188, 212, 0.5);
+}
